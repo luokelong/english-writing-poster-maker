@@ -1,0 +1,8 @@
+{
+  "name": "English Writing Poster Maker",
+  "description": "Customizable 6-poster 100% vector English language educational poster set for US Letter and A4 printing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
